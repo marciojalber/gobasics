@@ -1,9 +1,10 @@
 // Package config provides lang definition for the application.
 package config
 
+const DefaultLang = "{{.defaultLang}}"
 var (
 	// Language of the application instance.
-	lang string = "{{.defaultLang}}"
+	lang string = DefaultLang
 )
 
 // Returns whether some language is supported or not.
