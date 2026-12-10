@@ -3,10 +3,12 @@ package errs
 
 import "github.com/marciojalber/gobasics/config"
 
+// Errors for field validation.
 type ErrFieldValidation struct {
 	Field string
 }
 
+// Implements the Error interface for ErrFieldValidation with i18n applied.
 func (err *ErrFieldValidation) Error() string {
 	enMsg := "Invalid field '" + err.Field + "'."
 	switch config.GetLang() {
