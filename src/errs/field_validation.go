@@ -1,7 +1,9 @@
 // Package errs provides customized errors to the application.
 package errs
 
-import "github.com/marciojalber/gobasics/config"
+import (
+	"github.com/marciojalber/gobasics/config"
+)
 
 // Errors for field validation.
 type ErrFieldValidation struct {
