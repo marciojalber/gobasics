@@ -1,7 +1,6 @@
-# gobasics
+# marciojalber.com
 
-Go basics is a collection of indispensable tools and basic structure
-to create professional go projects.
+Look at my job as Fullstack developer (backend focused).
 
 ## scripts
 
